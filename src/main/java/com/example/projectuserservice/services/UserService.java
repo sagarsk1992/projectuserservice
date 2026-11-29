@@ -12,7 +12,7 @@ public class UserService {
     private UserRepository userRepository;
 
     UserService(BCryptPasswordEncoder bCryptPasswordEncoder,
-                UserRepository userRepositor) {
+                UserRepository userRepository) {
         this.bCryptPasswordEncoder = bCryptPasswordEncoder;
         this.userRepository = userRepository;
 
